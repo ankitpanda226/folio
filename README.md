@@ -172,8 +172,4 @@ The repository contains no production database, credentials, or hosting project 
 - PDF uses native browser printing. Native PDF output and a complete phone/browser/IME matrix need broader verification.
 - Revocation cannot remove text that someone has already loaded or downloaded. There is no permanent-delete operation or offline draft queue.
 
-## Development notes
 
-Developed with AI assistance: **Codex** supported implementation and testing, and **Lovable** contributed the visual design integrated with the document API.
-
-Next priorities: production authentication, a maintained editor engine, durable local draft recovery, and broader browser coverage.
